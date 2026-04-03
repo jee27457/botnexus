@@ -1,0 +1,2 @@
+# botnexus
+nexusfx hedge bot
